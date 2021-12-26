@@ -1,0 +1,3 @@
+* The client makes a REST call to our API, the token is sent as part of the Authorization header by following the Bearer Scheme.
+* The request is intercepted by the JWTAuthenticationFilter, which is a custom component, this filter class validates JWT, and if the token is valid, the request is forwarded to the corresponding Controller.
+![Validate JWT](https://user-images.githubusercontent.com/30948641/105883984-794fcd80-602d-11eb-8b33-fb631cd2a001.png)
